@@ -4,9 +4,9 @@
   "description": "A modern boilerplate with Bun, Hono, and Prisma",
   "main": "index.ts",
   "scripts": {
-    "dev": "bun run --watch index.ts",
-    "start": "bun run index.ts",
-    "build": "bun build index.ts --outdir ./dist --target bun",
+    "dev": "node init && bun run --watch index.ts",
+    "start": "node init && bun run index.ts",
+    "build": "node init && bun build index.ts --outdir ./dist --target bun",
     "prisma:generate": "bunx prisma generate",
     "prisma:migrate:dev": "bunx prisma migrate dev",
     "prisma:migrate:deploy": "bunx prisma migrate deploy",
@@ -16,9 +16,11 @@
   "dependencies": {
     "@prisma/client": "5.2.0",
     "class-validator": "^0.14.0",
+    "dotenv": "^8.2.0",
     "hono": "^3.6.0",
     "http-status": "^1.7.0",
     "jsonwebtoken": "^9.0.2",
+    "node-fetch": "^3.3.2",
     "zod": "^3.22.2"
   },
   "devDependencies": {
@@ -30,7 +32,14 @@
   "prisma": {
     "schema": "src/prisma/schema.prisma"
   },
-  "keywords": ["bun", "hono", "prisma", "typescript", "api", "boilerplate"],
+  "keywords": [
+    "bun",
+    "hono",
+    "prisma",
+    "typescript",
+    "api",
+    "boilerplate"
+  ],
   "author": "",
   "license": "MIT"
 }
