@@ -4,9 +4,9 @@
   "description": "A modern boilerplate with Bun, Hono, and Prisma",
   "main": "index.ts",
   "scripts": {
-    "dev": "node init && bun run --watch index.ts",
-    "start": "node init && bun run index.ts",
-    "build": "node init && bun build index.ts --outdir ./dist --target bun",
+    "dev": "bun run --watch index.ts",
+    "start": "bun run index.ts",
+    "build": "bun build index.ts --outdir ./dist --target bun",
     "prisma:generate": "bunx prisma generate",
     "prisma:migrate:dev": "bunx prisma migrate dev",
     "prisma:migrate:deploy": "bunx prisma migrate deploy",
